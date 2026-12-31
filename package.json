@@ -1,0 +1,22 @@
+{
+  "name": "mcp-orders-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP server that lets an AI assistant read and update restaurant orders",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "inspect": "npx -y @modelcontextprotocol/inspector@2.21.0 --protocol-era modern node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0"
+  }
+}

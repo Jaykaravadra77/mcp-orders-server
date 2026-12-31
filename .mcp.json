@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "orders": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/server.js"]
+    }
+  }
+}
