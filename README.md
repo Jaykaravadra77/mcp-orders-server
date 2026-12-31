@@ -2,8 +2,8 @@
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI assistant, such as Claude Code, read and update restaurant orders in plain language.
 
-> "Which orders are still new?" → the assistant calls `list_orders`
-> "Mark order 101 as preparing" → it calls `update_order_status`, after you approve
+- "Which orders are still new?" → the assistant calls `list_orders`
+- "Mark order 101 as preparing" → it calls `update_order_status`, after you approve
 
 Built with Node.js, the official MCP TypeScript SDK v2 and Zod.
 
